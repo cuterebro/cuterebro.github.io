@@ -1,8 +1,8 @@
 baseurl = "https://cuterebro.weburn.ru/"
 locale = "ru"
 defaultContentLanguage = "ru"
-title = "Архив впечатлений"
-theme = "freefall"
+title = "Гулкое ро"
+theme = "koshtyr"
 paginate = 10
 enableEmoji = true
 enableRobotsTXT = true
@@ -10,7 +10,7 @@ pluralizelisttitles = false
 
 [Params]
 # pretitle = "Загадочная надпись над заголовком"
-subtitle = "Понедельник, 28 сентября 2026, 8 страниц, 48779 байт"
+subtitle = "Четверг, 03 декабря 2026, 10 страниц, 69994 байт"
 footerTagline = "Литературный блогъ · Безъ цензуры · Безъ компромиссовъ"
 mainSections = ["blog"]
 logo = "/img/avatar-icon.png"

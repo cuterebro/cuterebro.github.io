@@ -1,0 +1,77 @@
+header {
+  text-align: right;
+}
+
+header .header {
+  display: inline-block;
+  padding: 0 var(--page-padding) 1em;
+}
+
+.heading {
+  display: inline-block;
+  margin-bottom: 1em;
+}
+
+.heading h2 {
+  line-height: 1;
+  margin-bottom: 0.1em;
+}
+
+.heading .pretitle,  .heading .subtitle {
+  font-weight: 100;
+  font-size: small;
+  letter-spacing: clamp(0rem, 0.5vw, 0.6rem);
+  text-align: center;
+}
+
+header {
+  margin-bottom: 0.3em;
+}
+
+header nav {
+  margin: 0.3em 0;
+}
+
+header h1 {
+  letter-spacing: clamp(0rem, 0.7vw, 0.8rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+header nav ul {
+  padding: 0 var(--page-padding);
+  display: flex;
+  justify-content: flex-end;
+  gap: 2em;
+  flex-wrap: wrap;
+  background: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+header nav li {
+  display: inline;
+  list-style: none;
+}
+
+header nav a {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid transparent;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    // font-size: 2em;
+    // letter-spacing: 0.2em;  
+  }
+  .heading .pretitle,  .heading .subtitle {
+    //letter-spacing: 0.1em;
+  }
+  header nav ul {
+    gap: 1em;
+  }
+}
