@@ -6,7 +6,7 @@ else
   now=$(date "+%A, %d %B %Y")
   size=`{ find ./content -type f -name "*.md" -printf "%s+"; echo 0; } | bc`
   count=`find ./content -type f -name "*.md" | wc -l` 
-  yq -i ".Params.subtitle=\"$now, $count страниц, $size байт\"" hugo.toml
+  yq -i ".Params.subtitle=\"$now · $count страниц · $size байт\"" hugo.toml
 
   eval "$(ssh-agent -s)" && ssh-add ~/.ssh/cuterebro_ed25519
   git add .
