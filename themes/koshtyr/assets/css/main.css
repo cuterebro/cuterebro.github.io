@@ -42,14 +42,13 @@ h1 {
 
 h2 {
   font-size: 2em;
-  // letter-spacing: 0.1em;
   font-weight: 400;
 }
 
 h3 {
   font-size: 1.5em;
   font-weight: 400;
-  margin-bottom: 0.2em;
+  margin-bottom: 0.4em;
 }
 
 body .trunk {
@@ -82,6 +81,11 @@ main .leviathan {
 main p {
   text-align: justify;
   margin-bottom: 1em;
+}
+
+main img {
+  margin: 0 auto;
+  mix-blend-mode: multiply;
 }
 
 main .page-header {
@@ -119,16 +123,11 @@ main section .summary {
 }
 
 main ol {
-  // list-style-position: inside;
   padding: 0 2em;
 }
 
 main ol li {
   margin-bottom: 0.5em;
-}
-
-main ol li::marker {
-  // font-size: 1.2em;
 }
 
 main .footnotes {
@@ -151,17 +150,13 @@ main .taxonomy ul li {
 
 .svg-divider {
   width: 80%;
-  margin: 0 auto;
-  margin-bottom: 2em;
+  margin: 0 auto clamp(1rem, 3vw, 3rem);
+  // margin-bottom: 2em;
   height: 3em;
   background-color: currentColor;
-  -webkit-mask-image: var(--icon);
   mask-image: var(--icon);
-  -webkit-mask-size: contain;
   mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-  -webkit-mask-position: center;
   mask-position: center;   
 }
 
@@ -174,10 +169,16 @@ footer {
 
 @media (max-width: 600px) {
   body {
-    // font-size: calc(var(--text-size) * 0.8);
     padding: 0 0.5em;
   }
   main {
     padding: 1.5em 0.8em;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  main img {
+    filter: invert(1);
+    mix-blend-mode: screen;
   }
 }
