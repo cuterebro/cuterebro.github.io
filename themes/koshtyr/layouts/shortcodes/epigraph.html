@@ -1,0 +1,7 @@
+<div class="epigraph">
+  <blockquote>
+  {{ $quote := strings.Trim .Inner "\n" | replaceRE "\n" "<br/>" }}
+  {{ $quote | .Page.RenderString (dict "display" "block") }}
+  </blockquote>
+  {{- with .Get "author" }}<span class="author">{{ . }}</span>{{ end -}}
+</div>

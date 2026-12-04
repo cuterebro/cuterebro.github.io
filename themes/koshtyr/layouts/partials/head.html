@@ -1,5 +1,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+{{- with .Site.Params.author.name }}
+  <meta name="author" content="{{ . }}"/>
+{{- end }}
+{{- with .Site.Params.favicon }}
+  <link href='{{ . | absURL }}' rel='icon' type='image/x-icon'/>
+{{- end -}}
+<!-- Hugo Version number -->
+  {{ hugo.Generator -}}
+<!-- Links and stylesheets -->
+  <link rel="alternate" href="{{ "index.xml" | absLangURL }}" type="application/rss+xml" title="{{ .Site.Title }}">
+       
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

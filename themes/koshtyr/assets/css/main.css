@@ -78,8 +78,11 @@ main .leviathan {
   bottom: 0;
 }
 
+main {
+  text-align: justify;  
+}
+
 main p {
-  text-align: justify;
   margin-bottom: 1em;
 }
 
@@ -122,6 +125,10 @@ main section .summary {
   font-size: 0.8em;
 }
 
+main ul {
+  padding: 0 2em;
+}
+
 main ol {
   padding: 0 2em;
 }
@@ -141,6 +148,7 @@ main .taxonomy {
 
 main .taxonomy ul {
   list-style: none;
+  padding: 0;
   display: inline-block;
 }
 
@@ -158,6 +166,18 @@ main .taxonomy ul li {
   mask-size: contain;
   mask-repeat: no-repeat;
   mask-position: center;   
+}
+
+main .epigraph {
+  font-family: var(--font-header);
+  font-size: 80%;
+  margin-bottom: 2em;
+  text-align: right;
+}
+
+main .epigraph blockquote {
+  text-align: right;
+  font-style: italic;
 }
 
 footer {
