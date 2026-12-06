@@ -5,6 +5,7 @@
 
 html, body {
  height: 100%;
+ /*hyphens: auto;*/
 }
 
 body {
@@ -89,6 +90,10 @@ main p {
 main img {
   margin: 0 auto;
   mix-blend-mode: multiply;
+}
+
+main hr {
+  margin-bottom: 1em;
 }
 
 main .page-header {
@@ -178,6 +183,55 @@ main .epigraph {
 main .epigraph blockquote {
   text-align: right;
   font-style: italic;
+}
+
+main .small {
+  font-size: 75%;
+}
+
+main .tiny {
+  font-size: 60%;
+}
+
+main .columns {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 2em;
+  column-rule: 1px solid var(--color-border);
+}
+
+main .columns .column {
+  flex: 1 1 20rem;
+  min-width: 10rem;
+}
+
+main .columns .column.width-1 {
+  flex: 1;
+}
+
+main .columns .column.width-2 {
+  flex: 2;
+}
+
+main .columns .column.width-3 {
+  flex: 3;
+}
+
+main .columns .column.width-4 {
+  flex: 4;
+}
+
+main .columns .column.width-5 {
+  flex: 5;
+}
+
+.telescope {
+  border: 1px var(--color-border) dotted;
+  cursor: pointer;
+}
+
+.telescope > .inner {
+  display: none;
 }
 
 footer {

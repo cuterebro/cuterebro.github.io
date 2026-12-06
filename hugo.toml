@@ -10,7 +10,7 @@ pluralizelisttitles = false
 
 [Params]
 # pretitle = "Загадочная надпись над заголовком"
-subtitle = "Суббота, 05 декабря 2026 · 12 страниц · 95679 байт"
+subtitle = "Понедельник, 07 декабря 2026 · 13 страниц · 97755 байт"
 footerTagline = "Литературный блогъ · Безъ цензуры · Безъ компромиссовъ"
 mainSections = ["blog"]
 logo = "/img/avatar-icon.png"
