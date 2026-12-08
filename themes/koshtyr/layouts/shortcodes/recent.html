@@ -1,0 +1,5 @@
+{{ $section := .Get 0 | default "blog" }}
+{{ $count := .Get 1 | default 3 }}
+{{ $posts := where site.RegularPages "Section" $section }}
+
+{{ partial "section.html" (first $count $posts) }}

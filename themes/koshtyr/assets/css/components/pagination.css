@@ -1,0 +1,24 @@
+
+ul.pagination {
+  list-style: none;
+  padding: 0;
+  display: inline-block;
+}
+
+ul.pagination li {
+  display: inline-block;
+}
+
+ul.pagination li a {
+  border: 1px solid var(--color-border);
+  padding: 0 0.4em;
+}
+
+ul.pagination li.disabled a {
+  color: var(--color-text-muted);  
+}
+
+ul.pagination li.active a {
+  background: var(--color-border);
+  color: var(--color-bg);
+}

@@ -3,14 +3,13 @@ locale = "ru"
 defaultContentLanguage = "ru"
 title = "Гулкое ро"
 theme = "koshtyr"
-paginate = 10
 enableEmoji = true
 enableRobotsTXT = true
 pluralizelisttitles = false
 
 [Params]
 # pretitle = "Загадочная надпись над заголовком"
-subtitle = "Понедельник, 07 декабря 2026 · 13 страниц · 97755 байт"
+subtitle = "Вторник, 08 декабря 2026 · 13 страниц · 97951 байт"
 footerTagline = "Литературный блогъ · Безъ цензуры · Безъ компромиссовъ"
 mainSections = ["blog"]
 logo = "/img/avatar-icon.png"
@@ -29,6 +28,9 @@ name = "Cuterebro"
 website = "yourwebsite.com"
 email = "cuterebro@gmail.com"
 github = "cuterebro"
+
+[pagination]
+pagerSize = 10
 
 [markup.highlight]
 noClasses = false

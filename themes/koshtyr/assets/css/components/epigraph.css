@@ -1,0 +1,12 @@
+
+.epigraph {
+  font-family: var(--font-header);
+  font-size: 80%;
+  margin-bottom: 2em;
+  text-align: right;
+}
+
+.epigraph blockquote {
+  text-align: right;
+  font-style: italic;
+}

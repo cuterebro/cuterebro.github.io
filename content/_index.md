@@ -30,3 +30,4 @@ draft: false
 
 10. to be continued
 
+{{< recent "blog" 3 >}}

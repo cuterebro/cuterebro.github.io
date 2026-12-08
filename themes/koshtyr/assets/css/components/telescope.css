@@ -1,0 +1,8 @@
+.telescope {
+  border: 1px var(--color-border) dotted;
+  cursor: pointer;
+}
+
+.telescope > .inner {
+  display: none;
+}

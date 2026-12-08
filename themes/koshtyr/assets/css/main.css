@@ -1,23 +1,12 @@
 @import "base/variables.css";
 @import "base/reset.css";
+@import "base/layout.css";
 @import "components/header.css";
 @import "components/footer.css";
-
-html, body {
- height: 100%;
- /*hyphens: auto;*/
-}
-
-body {
-  position: relative;
-  box-sizing: border-box;
-  color: var(--color-text);
-  background-color: var(--color-bg);
-  font-family: var(--font-main);
-  font-size: var(--text-size);
-  line-height: 1.4;
-  padding: 0 1em 1em;
-}
+@import "components/columns.css";
+@import "components/telescope.css";
+@import "components/epigraph.css";
+@import "components/pagination.css";
 
 a {
   color: var(--color-accent);
@@ -52,15 +41,6 @@ h3 {
   margin-bottom: 0.4em;
 }
 
-body .trunk {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 100%; 
-  max-width: var(--container-width);
-  margin: 0 auto 1em;
-}
-
 main {
   position: relative;
   overflow: hidden;
@@ -71,10 +51,11 @@ main {
 } 
 
 main .leviathan {
+  font-family: var(--font-header);
   opacity: 0.5;
   position: absolute;
   line-height: 0.9em;
-  font-size: 30em;
+  font-size: clamp(15rem, 35vw, 40rem);
   right: 0;
   bottom: 0;
 }
@@ -142,6 +123,10 @@ main ol li {
   margin-bottom: 0.5em;
 }
 
+main .pages-list {
+  margin-bottom: 2em;
+}
+
 main .footnotes {
   font-size: 0.8em;
   margin: 2em 1em 0;
@@ -164,7 +149,6 @@ main .taxonomy ul li {
 .svg-divider {
   width: 80%;
   margin: 0 auto clamp(1rem, 3vw, 3rem);
-  // margin-bottom: 2em;
   height: 3em;
   background-color: currentColor;
   mask-image: var(--icon);
@@ -173,72 +157,12 @@ main .taxonomy ul li {
   mask-position: center;   
 }
 
-main .epigraph {
-  font-family: var(--font-header);
-  font-size: 80%;
-  margin-bottom: 2em;
-  text-align: right;
-}
-
-main .epigraph blockquote {
-  text-align: right;
-  font-style: italic;
-}
-
 main .small {
   font-size: 75%;
 }
 
 main .tiny {
   font-size: 60%;
-}
-
-main .columns {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: 2em;
-  column-rule: 1px solid var(--color-border);
-}
-
-main .columns .column {
-  flex: 1 1 20rem;
-  min-width: 10rem;
-}
-
-main .columns .column.width-1 {
-  flex: 1;
-}
-
-main .columns .column.width-2 {
-  flex: 2;
-}
-
-main .columns .column.width-3 {
-  flex: 3;
-}
-
-main .columns .column.width-4 {
-  flex: 4;
-}
-
-main .columns .column.width-5 {
-  flex: 5;
-}
-
-.telescope {
-  border: 1px var(--color-border) dotted;
-  cursor: pointer;
-}
-
-.telescope > .inner {
-  display: none;
-}
-
-footer {
-  margin: 1em auto;
-  text-align: center;
-  font-size: small;
-  padding: 1em 0;
 }
 
 @media (max-width: 600px) {

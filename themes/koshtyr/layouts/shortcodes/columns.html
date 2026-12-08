@@ -1,10 +1,10 @@
 {{- $sep := .Get "sep" | default "<!--break-->" -}}
-{{- $aspects := strings.Split (.Get "aspects" | default "3:3") ":" -}}
+{{- $classes := strings.Split (.Get "classes" | default "") ":" -}}
 <div class='columns'>
-  {{- $columns := strings.Split (.Inner | markdownify ) $sep -}}
+  {{- $columns := strings.Split .Inner $sep -}}
   {{- range $i, $inner := $columns }}
-    <div class="column {{ with index $aspects $i }} width-{{.}}{{ end }}">
-      {{- $inner | safeHTML -}}
+    <div class="column {{ with index $classes $i }} {{.}}{{ end }}">
+      {{- $inner | markdownify | safeHTML -}}
     </div>
   {{- end }}
 </div>
