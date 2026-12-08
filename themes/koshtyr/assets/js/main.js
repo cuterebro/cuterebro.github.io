@@ -3,9 +3,8 @@ function telescope_expand(e) {
   const ts = e.target
   const inner = ts.querySelector('.inner')
   if(inner) {
-    ts.innerHTML = inner.innerHTML
+    ts.replaceWith(...inner.childNodes);
   }
-  ts.classList.remove('telescope')  
 }
 
 document.addEventListener("DOMContentLoaded", () => {
